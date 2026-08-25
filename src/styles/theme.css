@@ -1,0 +1,83 @@
+/**
+ * GraphVeil Studio Design Tokens
+ * Bespoke forensic financial intelligence workspace theme
+ */
+
+:root {
+  /* Surface & Background Palettes */
+  --bg-primary: #080B11;
+  --bg-secondary: #0D121C;
+  --bg-surface: #121824;
+  --bg-surface-elevated: #182030;
+  --bg-surface-hover: #1E283C;
+  --bg-surface-active: #243048;
+  --bg-glass: rgba(18, 24, 36, 0.85);
+
+  /* Borders & Dividers */
+  --border-subtle: #1C2436;
+  --border-default: #26324B;
+  --border-strong: #334364;
+  --border-focus: #0EA5E9;
+  --border-highlight: #6366F1;
+
+  /* Typography Colors */
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-tertiary: #64748B;
+  --text-muted: #475569;
+  --text-inverse: #080B11;
+
+  /* Brand & Intelligence Accents */
+  --accent-cyan: #0EA5E9;
+  --accent-cyan-glow: rgba(14, 165, 233, 0.2);
+  --accent-cyan-bg: rgba(14, 165, 233, 0.08);
+  --accent-indigo: #6366F1;
+  --accent-indigo-glow: rgba(99, 102, 241, 0.2);
+  --accent-blue: #2563EB;
+
+  /* Semantic Priority & Risk Semantics */
+  --risk-high: #F43F5E;
+  --risk-high-bg: rgba(244, 63, 94, 0.12);
+  --risk-high-border: rgba(244, 63, 94, 0.35);
+
+  --risk-elevated: #FB923C;
+  --risk-elevated-bg: rgba(251, 146, 60, 0.12);
+  --risk-elevated-border: rgba(251, 146, 60, 0.35);
+
+  --risk-moderate: #F59E0B;
+  --risk-moderate-bg: rgba(245, 158, 11, 0.12);
+  --risk-moderate-border: rgba(245, 158, 11, 0.35);
+
+  --risk-low: #10B981;
+  --risk-low-bg: rgba(16, 185, 129, 0.12);
+  --risk-low-border: rgba(16, 185, 129, 0.35);
+
+  /* Entity Type Semantics */
+  --entity-company: #38BDF8;
+  --entity-director: #C084FC;
+  --entity-address: #FBBF24;
+  --entity-transaction: #34D399;
+
+  /* Typography */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Radii */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 7px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.6), 0 4px 6px -2px rgba(0, 0, 0, 0.4);
+  --shadow-panel: 0 8px 24px rgba(0, 0, 0, 0.45);
+
+  /* Transitions */
+  --transition-fast: 120ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 350ms cubic-bezier(0.4, 0, 0.2, 1);
+}

@@ -1,0 +1,220 @@
+/**
+ * GraphVeil Network Graph & Timeline Visual Styles
+ * Precision forensic network canvas, multi-track timeline, and evidence drawer
+ */
+
+.graph-canvas-container {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  background-color: var(--bg-primary);
+  background-image: 
+    radial-gradient(rgba(38, 50, 75, 0.4) 1px, transparent 0);
+  background-size: 20px 20px;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+}
+
+.graph-cytoscape-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+/* Floating Graph Controls Toolbar */
+.graph-toolbar {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-md);
+}
+
+.graph-tool-btn {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.graph-tool-btn:hover {
+  background: var(--bg-surface-hover);
+  color: var(--accent-cyan);
+}
+
+/* Graph Legend */
+.graph-legend {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 10;
+  background: rgba(13, 18, 28, 0.9);
+  backdrop-filter: blur(6px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 8px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.legend-node {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.legend-node.company {
+  background: var(--entity-company);
+  border: 1px solid #7DD3FC;
+}
+
+.legend-node.director {
+  background: var(--entity-director);
+  border: 1px solid #C084FC;
+}
+
+.legend-node.address {
+  background: var(--entity-address);
+  border: 1px solid #FCD34D;
+}
+
+.legend-edge {
+  width: 12px;
+  height: 2px;
+  background: #64748B;
+}
+
+.legend-edge.transaction {
+  background: var(--entity-transaction);
+  border-top: 1px dashed var(--entity-transaction);
+}
+
+/* Node Inspector Popover / Sidebar Drawer */
+.node-inspector-drawer {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 320px;
+  max-height: calc(100% - 24px);
+  z-index: 15;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-panel);
+  overflow-y: auto;
+  animation: slideInLeft 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-12px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Multi-track Timeline Scrubber Styles */
+.timeline-container {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  gap: 14px;
+}
+
+.timeline-track-lane {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  border-bottom: 1px solid rgba(28, 36, 54, 0.6);
+  position: relative;
+  padding: 3px 0;
+}
+
+.timeline-track-lane:last-child {
+  border-bottom: none;
+}
+
+.timeline-entity-label {
+  width: 170px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-primary);
+  flex-shrink: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-right: 8px;
+}
+
+.timeline-track-canvas {
+  flex: 1;
+  height: 24px;
+  position: relative;
+  background: rgba(8, 11, 17, 0.6);
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+}
+
+.timeline-dormancy-block {
+  position: absolute;
+  height: 100%;
+  background: repeating-linear-gradient(
+    45deg,
+    rgba(71, 85, 105, 0.15),
+    rgba(71, 85, 105, 0.15) 5px,
+    rgba(51, 65, 85, 0.3) 5px,
+    rgba(51, 65, 85, 0.3) 10px
+  );
+  border-left: 1.5px solid #64748B;
+  border-right: 1.5px solid #64748B;
+}
+
+.timeline-reactivation-marker {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--accent-cyan);
+  box-shadow: 0 0 6px var(--accent-cyan);
+  z-index: 2;
+}
+
+.timeline-tx-burst-marker {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  border-radius: var(--radius-xs);
+  background: rgba(244, 63, 94, 0.2);
+  border: 1px solid var(--risk-high);
+  z-index: 3;
+}
